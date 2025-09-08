@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Martona— Products</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1 class="logo">Martona</h1>
+    <nav>
+      <a href="index.html" class="active">Products</a>
+      <a href="cart.html">Cart <span id="navCartCount" class="pill">0</span></a>
+    </nav>
+  </header>
+
+  
+  
+<main class="container">
+  <h2>Products</h2>
+
+  <div style="display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 1rem;">
+    <label>
+      Category:
+      <select id="categoryFilter">
+        <option value="All">All</option>
+        <option value="Phones">Phones</option>
+        <option value="Laptops">Laptops</option>
+        <option value="PCs">PCs</option>
+        <option value="Shoes">Shoes</option>
+        <option value="Accessories">Accessories</option>
+      </select>
+    </label>
+
+    <label style="flex:1; min-width:200px;">
+      Search:
+      <input type="text" id="searchBox" placeholder="Search products..." />
+    </label>
+  </div>
+
+  <section id="productGrid" class="grid"></section>
+</main>
+
+  
+
+  <footer class="site-footer">
+    <small>© <span id="year"></span> Martona</small>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+
+</body>
+</html>

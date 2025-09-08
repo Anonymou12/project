@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simple Shop — Cart</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1 class="logo">Martona</h1>
+    <nav>
+      <a href="index.html">Products</a>
+      <a href="cart.html" class="active">Cart <span id="navCartCount" class="pill">0</span></a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h2>Your Cart</h2>
+
+    <section id="cartSection" class="card">
+      <div id="cartEmpty" class="muted">Your cart is empty.</div>
+      <table id="cartTable" class="cart-table hidden">
+        <thead>
+          <tr>
+            <th>Item</th>
+            <th class="right">Price</th>
+            <th class="center">Qty</th>
+            <th class="right">Subtotal</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="cartBody"></tbody>
+        <tfoot>
+          <tr>
+            <td colspan="3" class="right"><strong>Total:</strong></td>
+            <td class="right"><strong id="cartTotal">₦0</strong></td>
+            <td></td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <h3>Checkout</h3>
+    <form id="checkoutForm" class="card form">
+      <label>
+        Full Name
+        <input type="text" id="name" placeholder="Jane Doe" required />
+        <span class="error" data-for="name"></span>
+      </label>
+
+      <label>
+        Email
+        <input type="email" id="email" placeholder="jane@example.com" required />
+        <span class="error" data-for="email"></span>
+      </label>
+
+      <label>
+        Shipping Address
+        <textarea id="address" placeholder="123 Main Street, City" required></textarea>
+        <span class="error" data-for="address"></span>
+      </label>
+
+      <button type="submit" class="btn primary">Place Order</button>
+    </form>
+
+    <div id="orderSuccess" class="success hidden">
+      ✅ Order placed! A confirmation has been sent to your email.
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <small>© <span id="year"></span> MartoSna</small>
+  </footer>
+
+  <script type="module" src="js/cart.js"></script>
+</body>
+</html>
